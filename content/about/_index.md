@@ -230,8 +230,14 @@ I first got into science through physics back in middle school, which eventually
 The journey there wasn’t straightforward. I had to learn pretty much all of the theory on my own, and I know firsthand how frustrating it can be to find good resources, and to figure out whether a 700-page textbook is actually worth your time. Finding good problems to practice with is even harder. That’s a big part of why I’m here: I want to help democratize access to high-quality learning resources and practice material.
 Outside of olympiads, you’ll probably find me playing chess, cloud watching, or, as a good Brazilian should, playing football :)
 Currently working on: BiOClash; Helping build a place where olympiad students can more easily find high-quality problems to practice with.
-{{< /team-member >}}
+{{< /team-member >}} <br>
+ON PROBATIONARY PERIOD
+{{< team-member name="Adit Mital" role="Associate (Mike Ross Class)" avatar="/amavat.png" since="September 12th 26">}}
+Hey guys, I’m Adit, a senior in the UAE. I wanna go into commercial biotech (former burnt out pre-med) and am interested in drug discovery, biochem and computational biology. Having been a member of the UAE team at IBO'26, where our own training was pretty shoddy, I can confidently say that proper support is the number 1 thing standing between you, and your dream of an IBO medal. That's why I'm thrilled to be a part of BiOGuide’s mission for equal knowledge and to spread its word far and wide.
+Beyond biology, I enjoy just about anything that scratches that permanent itch in my brain, be it shredding van-halen arpeggios or a good bout of chess. Anyways, here’s to more pull-your-hair out Bio problems, for you, for me, and for everyone in between!
 
+Currently Working on: Content moderation and protocol support, and producing social media content for bioguideofficial for outreach.
+{{< /team-member >}}
 ## Frequently Asked Questions
 
 {{< faq-item q="Is BiOGuide free to use?" >}}
