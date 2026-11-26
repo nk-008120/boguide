@@ -99,7 +99,7 @@
   <thead><tr><th>Question</th><th>Olympiad</th><th>Year / Round</th><th>Subjects</th>{{ if $hasDifficulty }}<th>Difficulty</th>{{ end }}</tr></thead>
   <tbody>
     {{- range $rows }}
-    <tr class="qb-row" data-olympiad="{{ .olympiadId }}" data-year="{{ .yearId }}" data-subjects="{{ delimit .subjects "||" }}" data-difficulty="{{ .difficulty | default "" }}">
+    <tr class="qb-row" data-olympiad="{{ .olympiadId }}" data-year="{{ .yearId }}" data-subjects="{{ delimit .subjects "||" }}" data-difficulty="{{ .difficulty | default "" }}" data-label="{{ .olympiad }} {{ .yearName }} {{ .number }}" data-title="{{ .yearName }} {{ .round }}: {{ .number }}. {{ .name }}">
       <td><a href="{{ .url }}">{{ .number }}. {{ .name }}</a></td>
       <td>{{ .olympiad }}</td>
       <td>{{ .yearName }}: {{ .round }}</td>
@@ -235,6 +235,7 @@
   initWeakToggle();
 })();
 </script>
+<script src="{{ "js/papers-filtered-nav.js" | relURL }}" defer></script>
 {{- else }}
 <p class="papers-summary">No questions in the archive yet.</p>
 {{- end }}

@@ -2,6 +2,10 @@
 {{- $tier := 2 -}}
 {{- if hasPrefix $p "/bioclash/" -}}
   {{- $tier = 0 -}}
+{{- else if eq $p "/home-options/a/" -}}
+  {{- $tier = 4 -}}
+{{- else if hasPrefix $p "/home-options/" -}}
+  {{- $tier = 0 -}}
 {{- else if hasPrefix $p "/papers/" -}}
   {{- $tier = 1 -}}
 {{- else if .IsHome -}}

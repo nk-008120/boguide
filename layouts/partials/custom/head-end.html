@@ -42,6 +42,7 @@
 {{- if hasPrefix $path "/biobytes/horizon/" -}}{{ $extraStyles = $extraStyles | append "css/horizon.css" | append "css/horizon-motion.css" | append "css/horizon-terms.css" }}{{- end -}}
 {{- if eq $path "/biobytes/" -}}{{ $extraStyles = $extraStyles | append "css/biobytes-horizon.css" }}{{- end -}}
 {{- if eq $path "/bioclash/" -}}{{ $extraStyles = $extraStyles | append "css/bioclash-landing.css" }}{{- end -}}
+{{- if hasPrefix $path "/home-options/" -}}{{ $extraStyles = $extraStyles | append (cond (eq $path "/home-options/") "css/home-options/index.css" (printf "css/home-options/%s.css" (path.Base (strings.TrimSuffix "/" $path)))) }}{{- end -}}
 {{- $isHof := or (eq $path "/papers/leaderboard/") (gt (len (findRE `^/bioclash/[^/]+/leaderboard/$` $path)) 0) -}}
 {{- if $isHof -}}{{ $extraStyles = $extraStyles | append "css/hall-of-fame.css" }}{{- end -}}
 {{- if and (hasPrefix $path "/papers/") (strings.HasSuffix $path "/leaderboard/") (ne $path "/papers/leaderboard/") -}}{{ $extraStyles = $extraStyles | append "css/papers-leaderboard.css" }}{{- end -}}
@@ -81,7 +82,7 @@
 {{- if eq $fxTier 1 -}}
 <style>{{ ((slice (resources.Get "css/fx-core.css") (resources.Get "css/fx-static.css")) | resources.Concat "css/fx-tier-1.css" | minify).Content | safeCSS }}</style>
 {{- end -}}
-{{- if eq $path "/" -}}
+{{- if or (eq $path "/") (eq $path "/home-options/a/") -}}
 <script>(function(){var d=document.documentElement;if(window.matchMedia("(prefers-reduced-motion: reduce)").matches&&!/[?&]motion=on/.test(location.search))return;d.classList.add("hv-js");setTimeout(function(){if(!window.__hvStarted)d.classList.remove("hv-js")},4000)})()</script>
 {{- $homeParts := slice -}}
 {{- range slice "gsap.min.js" "ScrollTrigger.min.js" "ScrambleTextPlugin.min.js" -}}
@@ -140,7 +141,7 @@
 {{- $fontsCss := resources.Get "css/fonts.css" | minify -}}
 <link rel="preload" href="/fonts/montserrat-latin-a5ec5492.woff2" as="font" type="font/woff2" crossorigin>
 <style>{{ $fontsCss.Content | safeCSS }}</style>
-{{- if or (hasPrefix $path "/resources/") (hasPrefix $path "/biobytes/") (eq $path "/") -}}
+{{- if or (hasPrefix $path "/resources/") (hasPrefix $path "/biobytes/") (eq $path "/") (hasPrefix $path "/home-options/") -}}
 <link rel="preload" href="/fonts/cormorant-garamond-latin-74db058f.woff2" as="font" type="font/woff2" crossorigin>
 {{- end -}}
 {{- if or (hasPrefix $path "/papers/") (hasPrefix $path "/dashboard/") -}}
@@ -162,7 +163,7 @@
 <script src="{{ "js/papers-nav-account.js" | relURL }}" defer></script>
 <script src="{{ "js/staff-welcome.js" | relURL }}" defer></script>
 <script src="{{ "js/site-tutorial.js" | relURL }}" defer></script>
-{{- if or (eq $path "/") (eq $path "/about/") -}}
+{{- if or (eq $path "/") (eq $path "/about/") (eq $path "/home-options/a/") (eq $path "/home-options/c/") -}}
 <script src="{{ "js/country-counter.js" | relURL }}" defer></script>
 {{- end -}}
 {{- if hasPrefix $path "/biology-olympiad-preparation/" -}}

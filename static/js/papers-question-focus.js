@@ -16,6 +16,7 @@
     var nav = container.querySelector('.papers-quiz-nav');
     topnavEl.innerHTML = '';
     if (nav) topnavEl.appendChild(nav);
+    if (nav && window.BioFilteredNav) window.BioFilteredNav.apply(nav);
   }
 
   function runScripts(container) {
@@ -128,8 +129,8 @@
     if (swapping) return;
     swapping = true;
     fetchQuestion(url).then(function (frag) {
-      applyFragment(frag);
       if (push) history.pushState({ focusReader: true }, frag.title || '', url);
+      applyFragment(frag);
       swapping = false;
     }).catch(function () {
       swapping = false;

@@ -2292,6 +2292,22 @@ html.dark .papers-nav-next:hover {
   background: var(--papers-primary);
   filter: brightness(1.08);
 }
+.papers-nav-list {
+  white-space: nowrap;
+}
+.papers-problem-table tr.qb-row-current td {
+  background: var(--papers-primary-tint);
+}
+@media (max-width: 640px) {
+  .papers-quiz-nav-filtered .papers-nav-long {
+    display: none;
+  }
+  .focus-reader-topnav .papers-quiz-nav-filtered .papers-nav-list {
+    flex: 0 0 auto;
+    padding-left: 0.55rem;
+    padding-right: 0.55rem;
+  }
+}
 
 .papers-attempt-root {
   margin: 1rem 0;
