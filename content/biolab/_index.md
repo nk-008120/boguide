@@ -36,7 +36,7 @@ layout: "wide"
   <p class="biolab-section-intro">The core loop, once it exists:</p>
   <div class="biolab-hub-card">
     <div class="biolab-hub-header">
-      <span class="biolab-hub-kicker">BIOLAB / PROTOCOL FLOW</span>
+      <span class="biolab-hub-kicker">Protocol flow</span>
       <span class="biolab-hub-status"><span class="biolab-status-dot"></span>IN PLANNING</span>
     </div>
     <div class="biolab-hub-core">

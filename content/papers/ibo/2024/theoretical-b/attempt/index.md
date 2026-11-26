@@ -10,6 +10,7 @@ sitemap:
 <section id="attempt-start" class="attempt-screen">
   <h2>Timed Attempt - Theoretical B</h2>
   <p>50 questions · 195 minutes. Once you start, the page will try to go fullscreen and the timer begins immediately - there's no pause. You can jump to any question in any order, mark questions for review, and change answers freely before submitting. Subject categories are hidden until after you submit.</p>
+  {{< theory-guide variant="compact" label="Before you start" text="Read how an IBO gold medallist paces a full paper: easy problems first, then sweep the rest." >}}
   <div id="attempt-last-report-summary"></div>
   <button type="button" id="attempt-start-btn" class="papers-nav-btn papers-nav-next">Start Timed Attempt</button>
 </section>

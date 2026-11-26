@@ -141,6 +141,8 @@ This is the general preparation framework that applies regardless of which Biolo
 
 Eligibility, dates, and registration details change year to year. Always check your olympiad's official site for current information. This guide covers preparation strategy, not administrative details.
 
+{{< theory-guide id="prep" label="Featured guide" >}}
+
 ## Choose your starting point
 
 Not everyone starts from the same place. Find where you fit:

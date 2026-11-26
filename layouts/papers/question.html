@@ -4,6 +4,9 @@
     <div class="focus-reader-topbar">
       <a class="focus-reader-exit" href="{{ .Parent.RelPermalink }}">{{ partial "icon.html" "arrow-left" }} {{ .Parent.Title }}</a>
       <div class="focus-reader-topnav" id="focus-reader-topnav"></div>
+      {{- if findRE `/q[0-9][^/]*/$` .RelPermalink }}
+      <a class="papers-nav-btn tgf-topbar-link" href="/biobytes/articles/theory-exams/" title="How to Get Better at Theory Exams, by IBO gold medallist Yehuda Lester">{{ partial "icon.html" "book-open" }} <span class="tgf-topbar-label">Theory exam guide</span></a>
+      {{- end }}
       <button type="button" id="focus-reader-fs-btn" class="papers-nav-btn">{{ partial "icon.html" "maximize" }} <span class="focus-reader-fs-label">Fullscreen</span></button>
     </div>
     <div class="focus-reader-content-wrap">

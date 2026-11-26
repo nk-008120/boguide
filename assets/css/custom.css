@@ -1569,7 +1569,7 @@ html.dark .hextra-search-input-wrapper {
 
 :root {
   --papers-heading: 'Space Grotesk', 'Montserrat', ui-sans-serif, system-ui, sans-serif;
-  --papers-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Consolas, monospace;
+  --papers-mono: 'Montserrat', system-ui, sans-serif;
   --papers-card: #faf7f0;
   --papers-card-muted: #f0e9d8;
   --papers-border: #e0d6bc;
@@ -1624,6 +1624,7 @@ html.favourite {
 .papers-tag {
   display: inline-block;
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -1696,6 +1697,7 @@ html.dark .papers-callout a {
 }
 .papers-card-meta {
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.78rem;
   color: var(--papers-fg-muted);
 }
@@ -1724,6 +1726,7 @@ html.dark .papers-callout a {
 .papers-pill {
   display: inline-block;
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.03em;
@@ -1806,6 +1809,7 @@ html.dark .papers-filter-select option {
   background: transparent;
   color: var(--papers-fg-muted);
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.05em;
@@ -1830,6 +1834,7 @@ html.dark .papers-diff-btn.is-active {
   align-items: center;
   gap: 0.35rem;
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.66rem;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -1893,6 +1898,7 @@ html.dark .papers-difficulty-hard {
   min-width: 2.5rem;
   text-align: center;
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-weight: 700;
   font-size: 1.15rem;
   color: var(--papers-primary-strong);
@@ -1924,6 +1930,7 @@ html.dark .papers-problem-index {
   position: relative;
   z-index: 1;
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.66rem;
   letter-spacing: 0.06em;
   color: var(--papers-accent-dim);
@@ -1936,6 +1943,7 @@ html.dark .papers-problem-index {
   position: relative;
   z-index: 1;
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.85rem;
   color: var(--papers-fg-muted);
   white-space: nowrap;
@@ -1992,6 +2000,7 @@ html.dark .papers-subject-tag:hover {
 }
 .tf-quiz-letter {
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-weight: 700;
   color: var(--papers-primary-strong);
 }
@@ -2111,6 +2120,7 @@ html.dark .tf-quiz-reset {
 }
 .tf-quiz-score {
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-weight: 700;
 }
 
@@ -2149,6 +2159,7 @@ html.dark .tf-quiz-reset {
   align-items: center;
   justify-content: center;
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.85rem;
   font-weight: 700;
   border: 2px solid var(--papers-border-strong);
@@ -2205,6 +2216,7 @@ html.dark .tf-quiz-row.incorrect .tf-btn-mcq.selected:not(.correct-answer) .tf-m
 }
 .tf-numeric-input {
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.95rem;
   padding: 0.4rem 0.75rem;
   border-radius: var(--papers-radius-sm);
@@ -2248,6 +2260,7 @@ html.dark .tf-quiz-row.incorrect .tf-btn-mcq.selected:not(.correct-answer) .tf-m
 }
 .papers-nav-btn {
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.05em;
@@ -2346,6 +2359,7 @@ html.dark .attempt-last-report {
 }
 .attempt-timer {
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 1.35rem;
   font-weight: 700;
   color: var(--papers-accent);
@@ -2432,6 +2446,7 @@ html.dark .attempt-last-report {
   aspect-ratio: 1;
   border-radius: var(--papers-radius-sm);
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.85rem;
   font-weight: 700;
   cursor: pointer;
@@ -2460,6 +2475,7 @@ html.dark .attempt-palette-btn.partial { background: rgba(253, 203, 88, 0.14); b
   justify-content: space-between;
   margin-bottom: 0.75rem;
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-weight: 700;
   letter-spacing: 0.04em;
   color: var(--papers-accent-dim);
@@ -2512,6 +2528,7 @@ html.dark .attempt-mark-btn.active {
 
 .attempt-score-hero {
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 2.6rem;
   font-weight: 700;
   color: var(--papers-primary-strong);
@@ -2561,6 +2578,7 @@ html.dark .attempt-score-hero {
 }
 .attempt-subject-pct {
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.85rem;
   font-weight: 700;
   white-space: nowrap;
@@ -4941,3 +4959,235 @@ html.dark .bio-consent-text a { color: #c4b0e6; }
 html.dark .bio-consent-btn { color: #c4b0e6; border-color: #a68bd6; }
 html.dark .bio-consent-btn-primary { background: #8965c4; color: #ffffff; border-color: #8965c4; }
 @media print { .bio-consent { display: none; } }
+
+.tgf {
+  --tgf-ink: #1a1a2e;
+  --tgf-muted: #55607a;
+  --tgf-line: rgba(26, 26, 46, 0.12);
+  --tgf-surface: #ffffff;
+  --tgf-tint: rgba(137, 101, 196, 0.08);
+  --tgf-accent: #7450b8;
+  --tgf-sage: #4f6e4b;
+  --tgf-on-accent: #ffffff;
+  box-sizing: border-box;
+  color: var(--tgf-ink);
+  border: 1px solid var(--tgf-line);
+  border-radius: 16px;
+  background: var(--tgf-surface);
+  font-family: 'Montserrat', system-ui, sans-serif;
+}
+html.dark .tgf {
+  --tgf-ink: #ecebf3;
+  --tgf-muted: #a9adc2;
+  --tgf-line: rgba(236, 235, 243, 0.14);
+  --tgf-surface: #17171f;
+  --tgf-tint: rgba(167, 139, 250, 0.1);
+  --tgf-accent: #b9a2ef;
+  --tgf-sage: #93b58e;
+  --tgf-on-accent: #17171f;
+}
+.tgf a {
+  color: inherit;
+  text-decoration: none;
+}
+.tgf-label {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0;
+  font-family: 'Montserrat', system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--tgf-accent);
+}
+.tgf-dot {
+  flex: none;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--tgf-sage);
+}
+.tgf-title {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-weight: 600 !important;
+  line-height: 1.1 !important;
+  color: var(--tgf-ink);
+}
+.tgf-text {
+  color: var(--tgf-muted);
+  line-height: 1.55;
+}
+.tgf--full {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+  margin: 2.5rem 0;
+  padding: 2rem;
+}
+.tgf--full .tgf-title {
+  margin: 0.9rem 0 0.4rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+  font-size: clamp(1.9rem, 3.2vw, 2.6rem) !important;
+}
+.tgf--full .tgf-title a:hover {
+  color: var(--tgf-accent);
+}
+.tgf-by {
+  margin: 0 0 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--tgf-sage);
+}
+.tgf--full .tgf-text {
+  margin: 0 0 1.4rem;
+  font-size: 0.98rem;
+}
+.tgf-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.75rem 1.3rem;
+  border-radius: 999px;
+  background: var(--tgf-accent);
+  color: var(--tgf-on-accent) !important;
+  font-weight: 600;
+  font-size: 0.92rem;
+  transition: filter 0.15s ease;
+}
+.tgf-btn:hover,
+.tgf-btn:focus-visible {
+  filter: brightness(1.1);
+}
+.tgf-points {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+  counter-reset: tgf;
+}
+.tgf-points li {
+  margin: 0 !important;
+  counter-increment: tgf;
+}
+.tgf-points a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 1rem;
+  border: 1px solid var(--tgf-line);
+  border-radius: 12px;
+  background: var(--tgf-tint);
+  transition: border-color 0.15s ease;
+}
+.tgf-points a::before {
+  content: "0" counter(tgf);
+  font-family: 'Montserrat', system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: var(--tgf-accent);
+}
+.tgf-points a:hover,
+.tgf-points a:focus-visible {
+  border-color: var(--tgf-accent);
+}
+.tgf-points b {
+  font-size: 0.95rem;
+  color: var(--tgf-ink);
+}
+.tgf-points span {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--tgf-muted);
+}
+.tgf--compact {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 1.25rem;
+  align-items: center;
+  margin: 1.75rem 0;
+  padding: 1rem 1.25rem;
+  transition: border-color 0.15s ease;
+}
+.tgf--compact:hover,
+.tgf--compact:focus-visible {
+  border-color: var(--tgf-accent);
+}
+.tgf-compact-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+.tgf--compact .tgf-title {
+  font-size: 1.35rem;
+}
+.tgf--compact .tgf-text {
+  font-size: 0.86rem;
+}
+.tgf-go {
+  font-size: 0.88rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--tgf-accent);
+}
+@media (max-width: 800px) {
+  .tgf--full {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    padding: 1.5rem 1.25rem;
+  }
+}
+@media (max-width: 560px) {
+  .tgf-points {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tgf--compact {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.6rem;
+  }
+}
+@media (max-width: 640px) {
+  .tgf-topbar-label {
+    display: none;
+  }
+  .tgf-topbar-link {
+    padding: 0.35rem 0.6rem;
+  }
+}
+.tgf-original-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.4rem;
+}
+.tgf-original .tgf-go:hover,
+.tgf-original .tgf-go:focus-visible {
+  text-decoration: underline;
+}
+@media (max-width: 560px) {
+  .tgf-original-links {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1.25rem;
+  }
+}
+:root {
+  --hx-font-mono: 'Montserrat', system-ui, sans-serif;
+  --hx-default-mono-font-family: 'Montserrat', system-ui, sans-serif;
+}
+code,
+kbd,
+samp,
+pre {
+  font-family: 'Montserrat', system-ui, sans-serif;
+}

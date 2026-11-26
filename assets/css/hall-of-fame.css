@@ -5,7 +5,7 @@
   --hof-line-strong: rgba(227, 181, 74, 0.6);
   --hof-panel: rgba(18, 14, 26, 0.78);
   --hof-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
-  --hof-mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", Menlo, Consolas, monospace;
+  --hof-mono: 'Montserrat', system-ui, sans-serif;
   overflow-x: clip;
   background-image: none;
 }
@@ -45,8 +45,9 @@
   align-items: center;
   gap: 0.9em;
   font-family: var(--hof-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.74rem;
-  letter-spacing: 0.3em;
+  letter-spacing: 0.06em;
   color: var(--bc-gold);
 }
 :is(#bioclash-leaderboard-root, #bioclash-round-leaderboard-root) .bioclash-case-header-agency::before,
@@ -62,8 +63,9 @@
 :is(#bioclash-leaderboard-root, #bioclash-round-leaderboard-root) .bioclash-case-header-division {
   margin: 0.7rem 0 1.6rem;
   font-family: var(--hof-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.66rem;
-  letter-spacing: 0.22em;
+  letter-spacing: 0.06em;
   color: var(--hof-violet);
   opacity: 0.9;
 }
@@ -110,9 +112,10 @@
 }
 :is(#bioclash-leaderboard-root, #bioclash-round-leaderboard-root) .bioclash-eyebrow {
   font-family: var(--hof-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
   font-weight: 500;
-  letter-spacing: 0.24em;
+  letter-spacing: 0.06em;
 }
 :is(#bioclash-leaderboard-root, #bioclash-round-leaderboard-root) .bioclash-season-champions-note,
 :is(#bioclash-leaderboard-root, #bioclash-round-leaderboard-root) .bioclash-champions-status {
@@ -164,9 +167,10 @@
 }
 :is(#bioclash-leaderboard-root, #bioclash-round-leaderboard-root) :is(.bioclash-leaderboard-panel, .bioclash-panel) h2::before {
   font-family: var(--hof-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
   font-weight: 500;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.06em;
   color: var(--hof-violet);
 }
 
@@ -203,8 +207,9 @@
 }
 :is(#bioclash-leaderboard-root, #bioclash-round-leaderboard-root) .papers-test-card-sub {
   font-family: var(--hof-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.7rem;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 :is(#bioclash-leaderboard-root, #bioclash-round-leaderboard-root) .papers-hof-slot {

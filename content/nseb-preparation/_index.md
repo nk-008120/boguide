@@ -60,6 +60,8 @@ The full topic breakdown, graded by difficulty, is on the [Study Resources page]
 
 **4. Track your accuracy by topic.** A simple spreadsheet, or the [Study Dashboard](/dashboard/), works well: log which topics you get wrong across practice papers. Clear weak spots usually show up after three or four papers, which tells you exactly where to spend the next study block.
 
+{{< theory-guide variant="compact" label="Exam strategy" text="An IBO gold medallist on pacing a paper, reading data carefully and learning from every mock exam. Useful from NSEB onwards." >}}
+
 ## Common mistakes
 
 **Skipping plant biology.** Students with strong zoology backgrounds often under-study botany, and NSEB tests it just as heavily. Photosynthesis mechanisms, plant hormones, and plant diversity are not optional extras.

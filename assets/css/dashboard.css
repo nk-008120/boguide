@@ -109,6 +109,7 @@ html.dark .dashboard-stat-number {
 }
 .dashboard-stat-label {
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
   color: var(--papers-fg-muted);
   margin-top: 0.35rem;
@@ -154,6 +155,7 @@ html.dark .dashboard-section-group h3 {
   padding: 0.1rem 0.5rem;
   border-radius: var(--radius-pill);
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.68rem;
   font-weight: 700;
   color: #fff;
@@ -185,6 +187,7 @@ html.dark .dashboard-section-group h3 {
 }
 .dashboard-section-stats {
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.78rem;
   color: var(--papers-fg-muted);
   margin-bottom: 0.3rem;
@@ -225,6 +228,7 @@ html.dark .dashboard-recent-score {
 }
 .dashboard-recent-date {
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   color: var(--papers-fg-muted);
   font-size: 0.78rem;
 }
@@ -256,6 +260,7 @@ html.dark .dashboard-sparkline {
 }
 .dashboard-collapse-count {
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-weight: 400;
   font-size: 0.76rem;
   color: var(--papers-fg-muted);
@@ -306,12 +311,14 @@ html.dark .dashboard-sparkline {
 
 .dashboard-recent-meta {
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.76rem;
   color: var(--papers-fg-muted);
   white-space: nowrap;
 }
 .dashboard-recent-delta {
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.75rem;
   font-weight: 700;
   margin-left: 0.3rem;
@@ -364,6 +371,7 @@ html.dark .dashboard-sparkline {
 .dashboard-readiness-pct.poor { color: var(--dashboard-status-poor); }
 .dashboard-readiness-detail {
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.8rem;
   color: var(--papers-fg-muted);
   margin-top: 0.4rem;
@@ -392,6 +400,7 @@ html.dark .dashboard-sparkline {
 }
 .dashboard-next-header {
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -433,6 +442,7 @@ html.dark .dashboard-plan-btn:hover { background: var(--papers-primary); }
   background: transparent;
   cursor: pointer;
   font-family: var(--papers-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.82rem;
   color: var(--papers-fg-muted);
   transition: border-color 0.15s ease, color 0.15s ease;

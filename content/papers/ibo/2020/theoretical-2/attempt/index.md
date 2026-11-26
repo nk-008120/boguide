@@ -11,6 +11,7 @@ sitemap:
   <h2>Timed Attempt - Theoretical 2</h2>
   <p>45 questions · 180 minutes. Mixed format (multiple-choice, numeric fill-ins, true/false, and a few short-answer questions) - short-answer questions are shown for you to check against the model answer but aren't scored.</p>
   <p>Once you start, the page will try to go fullscreen and the timer begins immediately - there's no pause. You can jump to any question in any order, mark questions for review, and change answers freely before submitting. Subject categories are hidden until after you submit.</p>
+  {{< theory-guide variant="compact" label="Before you start" text="Read how an IBO gold medallist paces a full paper: easy problems first, then sweep the rest." >}}
   <div id="attempt-last-report-summary"></div>
   <button type="button" id="attempt-start-btn" class="papers-nav-btn papers-nav-next">Start Timed Attempt</button>
 </section>

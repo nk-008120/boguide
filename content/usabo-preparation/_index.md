@@ -161,6 +161,8 @@ USABO registration goes through your school, not through individual sign-up. Her
 
 The registration window typically opens in the fall for a February Open Exam. Don't miss it -- late registration is usually not available.
 
+{{< theory-guide id="usabo" label="Exam strategy" text="Written for IBO-style papers, but the habits carry over to any timed biology exam: reading for the mechanism, pacing, learning from mock exams, and the maths behind data questions." >}}
+
 ## Common mistakes
 
 **Studying only what AP covered.** AP Biology gives you a head start, but it's not sufficient. The topics USABO tests beyond AP -- enzyme kinetics, renal physiology, gene regulation, plant hormones -- are not "bonus" material. They're standard exam content.

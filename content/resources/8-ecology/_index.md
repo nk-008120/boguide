@@ -114,12 +114,12 @@ $$t_{double} = \frac{\ln 2}{r} \approx \frac{0.693}{r}$$
     <div style="flex:1; min-width:150px;">
       <label style="display:block; font-weight:600; font-size:0.85rem; margin-bottom:0.3rem; color:#2d6a4f;">📈 Growth rate \( r \)</label>
       <input type="range" id="rSlider" min="0.01" max="0.5" step="0.005" value="0.15" style="width:100%; accent-color:#2d6a4f;">
-      <span id="rValue" style="font-family:monospace; background:#eef2e6; padding:2px 8px; border-radius:20px; font-size:0.8rem;">0.150</span>
+      <span id="rValue" style="font-family:'Montserrat', system-ui, sans-serif; background:#eef2e6; padding:2px 8px; border-radius:20px; font-size:0.8rem;">0.150</span>
     </div>
     <div style="flex:1; min-width:150px;">
       <label style="display:block; font-weight:600; font-size:0.85rem; margin-bottom:0.3rem; color:#2d6a4f;">🌿 Initial \( N_0 \)</label>
       <input type="range" id="n0Slider" min="10" max="500" step="5" value="50" style="width:100%; accent-color:#2d6a4f;">
-      <span id="n0Value" style="font-family:monospace; background:#eef2e6; padding:2px 8px; border-radius:20px; font-size:0.8rem;">50</span>
+      <span id="n0Value" style="font-family:'Montserrat', system-ui, sans-serif; background:#eef2e6; padding:2px 8px; border-radius:20px; font-size:0.8rem;">50</span>
     </div>
   </div>
 
@@ -320,17 +320,17 @@ The term $\left(\frac{K-N}{K}\right)$ is the **unused fraction of carrying capac
     <div style="flex:1; min-width:120px;">
       <label style="display:block; font-weight:600; font-size:0.85rem; margin-bottom:0.3rem; color:#2d6a4f;">📈 Growth rate \( r \)</label>
       <input type="range" id="logRSlider" min="0.01" max="0.8" step="0.01" value="0.2" style="width:100%; accent-color:#2d6a4f;">
-      <span id="logRValue" style="font-family:monospace; background:#eef2e6; padding:2px 8px; border-radius:20px; font-size:0.8rem;">0.20</span>
+      <span id="logRValue" style="font-family:'Montserrat', system-ui, sans-serif; background:#eef2e6; padding:2px 8px; border-radius:20px; font-size:0.8rem;">0.20</span>
     </div>
     <div style="flex:1; min-width:120px;">
       <label style="display:block; font-weight:600; font-size:0.85rem; margin-bottom:0.3rem; color:#2d6a4f;">🌿 Carrying capacity \( K \)</label>
       <input type="range" id="logKSlider" min="100" max="1000" step="20" value="500" style="width:100%; accent-color:#2d6a4f;">
-      <span id="logKValue" style="font-family:monospace; background:#eef2e6; padding:2px 8px; border-radius:20px; font-size:0.8rem;">500</span>
+      <span id="logKValue" style="font-family:'Montserrat', system-ui, sans-serif; background:#eef2e6; padding:2px 8px; border-radius:20px; font-size:0.8rem;">500</span>
     </div>
     <div style="flex:1; min-width:120px;">
       <label style="display:block; font-weight:600; font-size:0.85rem; margin-bottom:0.3rem; color:#2d6a4f;">🌱 Initial \( N_0 \)</label>
       <input type="range" id="logN0Slider" min="10" max="900" step="10" value="50" style="width:100%; accent-color:#2d6a4f;">
-      <span id="logN0Value" style="font-family:monospace; background:#eef2e6; padding:2px 8px; border-radius:20px; font-size:0.8rem;">50</span>
+      <span id="logN0Value" style="font-family:'Montserrat', system-ui, sans-serif; background:#eef2e6; padding:2px 8px; border-radius:20px; font-size:0.8rem;">50</span>
     </div>
   </div>
 

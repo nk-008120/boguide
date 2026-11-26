@@ -17,10 +17,11 @@ body.fx main h1::before {
   top: 0;
   left: 0;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
   font-weight: 400;
   line-height: 1;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--fx-accent);
 }
@@ -94,6 +95,7 @@ body.fx .bio-ludo-legend-badge {
   background: var(--fx-accent);
   color: var(--fx-on-accent);
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
 }
 
 body.fx .bio-ludo-hud {
@@ -104,8 +106,9 @@ body.fx .bio-ludo-hud {
 }
 body.fx .bio-ludo-turn-indicator {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.82rem;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 body.fx .bio-ludo-die {
@@ -113,9 +116,11 @@ body.fx .bio-ludo-die {
   background: var(--fx-accent);
   color: var(--fx-on-accent);
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
 }
 body.fx .bio-ludo-hint {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.78rem;
   letter-spacing: 0.04em;
   color: var(--fx-muted);
@@ -157,10 +162,11 @@ body.fx .content > h2::before {
   top: 0;
   left: 0;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
   font-weight: 400;
   line-height: 1;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--fx-accent);
 }

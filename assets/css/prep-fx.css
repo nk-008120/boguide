@@ -18,10 +18,11 @@ body.fx-2 .prep-guide-wrapper > h2::before {
   top: 0;
   left: 0;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
   font-weight: 400;
   line-height: 1;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--fx-accent);
 }
@@ -38,8 +39,9 @@ body.fx-2 .olympiad-map-heading {
 }
 body.fx-2 .olympiad-legend-item {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.7rem;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--fx-muted);
 }
@@ -80,8 +82,9 @@ body.fx-2 .prep-picker-question > p,
 body.fx-2 .prep-picker-question > label,
 body.fx-2 .prep-picker-question > span {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.74rem;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--fx-accent);
 }
@@ -102,8 +105,9 @@ body.fx-2 .prep-jump-nav a {
   border-radius: var(--fx-pill);
   background: var(--fx-surface);
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.7rem;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   text-decoration: none;
   color: var(--fx-ink);
@@ -124,8 +128,9 @@ body.fx-2 .olympiad-directory-search {
 }
 body.fx-2 .olympiad-directory-count {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--fx-muted);
 }
@@ -147,12 +152,14 @@ body.fx-2 a.olympiad-directory-card:focus-visible {
 }
 body.fx-2 .olympiad-directory-flag {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   letter-spacing: 0.06em;
   color: var(--fx-accent);
 }
 body.fx-2 .olympiad-directory-badge {
   font-family: var(--fx-mono);
-  letter-spacing: 0.1em;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
 }
 
 body.fx-2 .content .prep-accordion-group .faq-item,
@@ -196,9 +203,10 @@ body.fx-2 .content table th {
   border-bottom: 1px solid var(--fx-line-strong);
   background: color-mix(in srgb, var(--fx-accent) 9%, var(--fx-surface-solid));
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.7rem;
   font-weight: 400;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--fx-ink);
 }

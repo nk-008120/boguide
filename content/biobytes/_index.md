@@ -11,6 +11,8 @@ cascade:
     layout: "gated-article"
 ---
 <div class="biobytes-wrapper">
+{{< theory-guide id="biobytes" label="Featured article" >}}
+
 {{< tabs >}}
 {{< tab name="BiOHorizon" >}}
 <div class="fp">
@@ -226,12 +228,12 @@ cascade:
     <p>How many hours it takes, which books to read, how to study so it sticks, and the order an IBO 2026 bronze medallist would follow if he started again from zero.</p>
     <span class="btn-outline">Read the Roadmap →</span>
   </a>
-  <a href="/biobytes/articles/neuroscience/" class="card">
+  <a href="/biobytes/articles/theory-exams/" class="card">
     <div class="card-icon">🧠</div>
-    <h3>How to get better at theory</h3>
-    <div class="badge fast">Theory Orz</div>
-    <p>Doing good at theory exams is not always dependent on your knowledge, or on how good you do in practice problem. Learn how to get better at the actual exams!</p>
-    <span class="btn-outline">Read Theory Tips →</span>
+    <h3>How to Get Better at Theory Exams</h3>
+    <div class="badge fast">Exam Strategy</div>
+    <p>An IBO 2026 gold medallist on chasing 4/4s, pacing a 50-problem paper, learning from every mock exam, and the maths and probability habits that make problems easier.</p>
+    <span class="btn-outline">Read the Guide →</span>
   </a>
   <a href="/biobytes/articles/lab-recommendations/" class="card">
     <div class="card-icon">🧪</div>

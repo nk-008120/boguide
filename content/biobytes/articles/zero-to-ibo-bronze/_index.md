@@ -166,6 +166,8 @@ BiOGuide has the IBO papers with worked solutions in the [BiOrchive](/papers/), 
 - [IBO past papers](https://www.ibo-info.org/en/info/papers.html). The archive is password protected.
 - [Ruslanbekov Ulukbek's Google Drive with all the materials](https://drive.google.com/drive/folders/1NUvrgRqAxe_F5CiM2L3PUQszDQBJcXuf?usp=sharing), which also includes Russian translations of many IBO past papers
 
+{{< theory-guide variant="compact" label="Next read" text="Once you are sitting past papers, read how an IBO gold medallist approaches the theory exam itself." >}}
+
 ## Will it be worth it?
 
 <div class="testimonial-quote-block">

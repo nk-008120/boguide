@@ -88,9 +88,10 @@ html.dark .fx-nav-veil {
   animation-direction: reverse;
 }
 .fx-nav-label {
-  font-family: ui-monospace, "SFMono-Regular", "Cascadia Mono", Menlo, Consolas, monospace;
+  font-family: 'Montserrat', system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
   font-size: 0.68rem;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--n-a);
 }

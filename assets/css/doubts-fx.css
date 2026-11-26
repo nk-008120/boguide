@@ -19,10 +19,11 @@ body.fx #content > h1::before {
   top: 0;
   left: 0;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
   font-weight: 400;
   line-height: 1;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   white-space: nowrap;
   color: var(--fx-accent);
@@ -37,6 +38,7 @@ body.fx .discussions-intro {
 }
 body.fx .discussions-status {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.8rem;
   font-style: normal;
   letter-spacing: 0.04em;
@@ -92,8 +94,9 @@ body.fx .discussions-filters select {
   padding: 0.5rem 1rem;
   border-radius: var(--fx-pill);
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.74rem;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
@@ -155,15 +158,17 @@ body.fx .discussions-thread-excerpt {
 }
 body.fx .discussions-thread-meta {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.7rem;
   letter-spacing: 0.06em;
   color: var(--fx-muted);
 }
 body.fx .discussions-badge {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.64rem;
   font-weight: 500;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.06em;
 }
 body.fx .discussions-badge-open {
   border: 1px solid color-mix(in srgb, var(--fx-accent-2) 55%, transparent);
@@ -209,8 +214,9 @@ html.dark body.fx .discussions-closed-note {
 }
 body.fx .discussions-back-link {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.74rem;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   text-decoration: none;
   color: var(--fx-accent);

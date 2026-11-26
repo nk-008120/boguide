@@ -44,7 +44,7 @@
 <div class="hv">
   <section class="hv-hero">
     <div class="hv-hero-main">
-      <p class="hv-eyebrow" data-hero style="--i:0"><span class="hv-dot"></span><span data-scramble>BiOGuide / Biology Olympiad preparation</span></p>
+      <p class="hv-eyebrow" data-hero style="--i:0"><span class="hv-dot"></span><span data-scramble>Biology Olympiad preparation</span></p>
       <h1 class="hero-title" aria-label="Your roadmap to Biology Olympiads">
         <span class="hwm" aria-hidden="true"><span class="hw" style="--i:0">Your</span></span>
         <span class="hwm" aria-hidden="true"><span class="hw" style="--i:1">roadmap</span></span>
@@ -101,6 +101,8 @@
     <a class="hv-door" href="/bioclash/"><span class="hv-label">Compete</span><span class="hv-door-title">BiOClash</span><span class="hv-door-text">Free online rounds through the season.</span></a>
   </nav>
 
+  {{ partial "custom/theory-guide-feature.html" (dict "id" "home" "label" "New guide") }}
+
   <div class="hv-marquee" aria-hidden="true">
     <div class="hv-marquee-track">
       {{- range seq 2 }}
@@ -112,7 +114,7 @@
   <section class="hv-section hv-reel" aria-labelledby="the-reel">
     <header class="hv-head hv-head--split">
       <div>
-        <p class="hv-label" data-scramble>Reel / v2.0.0 launch</p>
+        <p class="hv-label" data-scramble>The launch reel</p>
         <h2 class="hv-h2 hv-h2--xl" id="the-reel">This is just the beginning</h2>
       </div>
       <p class="hv-lead">POV: you started a little project to help students in Biology Olympiad prep and it turned into 10,000+ student visitors, 100+ live accounts, and a 10 person organization redefining olympiad preparation. Launching BiOGuide v2.0.0, a complete prep platform.</p>
@@ -136,7 +138,7 @@
 
   <section class="hv-section" aria-labelledby="start-here">
     <header class="hv-head">
-      <p class="hv-label" data-scramble>01 / Orientation</p>
+      <p class="hv-label" data-scramble>Orientation</p>
       <h2 class="hv-h2" id="start-here">Start Here</h2>
       <p class="hv-lead">New to Biology Olympiads, or not sure where to jump in? Pick what matches you best:</p>
     </header>
@@ -183,7 +185,7 @@
 
   <section class="hv-section" aria-labelledby="the-learning-path">
     <header class="hv-head">
-      <p class="hv-label" data-scramble>02 / Syllabus</p>
+      <p class="hv-label" data-scramble>Syllabus</p>
       <h2 class="hv-h2" id="the-learning-path">The Learning Path</h2>
       <p class="hv-lead">We cover the full IBO syllabus: 16 sections, 110+ topic pages, growing every week. Work through them in order, or jump straight to what you need.</p>
     </header>
@@ -218,7 +220,7 @@
 
   <section class="hv-section" aria-labelledby="practice-resources--more">
     <header class="hv-head">
-      <p class="hv-label" data-scramble>03 / Toolkit</p>
+      <p class="hv-label" data-scramble>Toolkit</p>
       <h2 class="hv-h2" id="practice-resources--more">Practice, Resources &amp; More</h2>
     </header>
     <div class="hv-bento">
@@ -235,7 +237,7 @@
 
   <section class="hv-section" aria-labelledby="what-makes-bioguide-stand-out">
     <header class="hv-head">
-      <p class="hv-label" data-scramble>04 / Built in house</p>
+      <p class="hv-label" data-scramble>Built in house</p>
       <h2 class="hv-h2" id="what-makes-bioguide-stand-out">What Makes BiOGuide Stand Out</h2>
     </header>
     <div class="hv-quad">
@@ -264,7 +266,7 @@
 
   <section class="hv-section" aria-labelledby="contribute-to-bioguide">
     <header class="hv-head">
-      <p class="hv-label" data-scramble>05 / Open project</p>
+      <p class="hv-label" data-scramble>Open project</p>
       <h2 class="hv-h2" id="contribute-to-bioguide">Contribute to BiOGuide</h2>
       <p class="hv-lead">BiOGuide is built by a team of 11 people from six countries, and we are still growing. If you want to help with olympiad content, problems, outreach or code, write to r6394175@gmail.com and join the team.</p>
     </header>
@@ -294,10 +296,15 @@
 
   <section class="hv-section" aria-labelledby="recent-updates">
     <header class="hv-head">
-      <p class="hv-label" data-scramble>06 / Changelog</p>
+      <p class="hv-label" data-scramble>Changelog</p>
       <h2 class="hv-h2" id="recent-updates">Recent Updates</h2>
     </header>
     <ol class="hv-log">
+      <li data-reveal>
+        <time class="hv-log-date">Nov 27 2026</time>
+        <p>New in <a href="/biobytes/">BiOBytes</a>: <a href="/biobytes/articles/theory-exams/">How to Get Better at Theory Exams</a>, a full theory exam guide by Yehuda Lester, IBO 2026 gold medallist from Israel. Exam strategy, the multi-pass approach, learning from mock exams, and the maths and probability habits behind T/F statements.</p>
+        <span class="hv-log-by">Nishit Kalani</span>
+      </li>
       <li data-reveal>
         <time class="hv-log-date">Oct 26 2026</time>
         <p>Welcome to <a href="https://bioguide.world">BiOGuide v2.1.0</a>. Sitewide UI UX improvement is the major feature. Reinforced security measured RLS and on site PHP and limited script injection. Encrypted bioclash papers on the repository. Addition of <a href="/content/biology-olympiad-preparation">country guides</a> (pending), and improvement of staff workflows. Contribution method opened to public for the world guides. BiOClash round closed and results under review. Also updated the site community reach from 'views' to visits, still sourced directly from Umami analytics daily.<a href="/content/biobytes/">BiOHorizon</a> launched, and the first two reports published. </p>
@@ -358,7 +365,7 @@
 
   <section class="hv-section hv-section--end" aria-labelledby="join-the-community">
     <header class="hv-head">
-      <p class="hv-label" data-scramble>07 / Signal</p>
+      <p class="hv-label" data-scramble>Community</p>
       <h2 class="hv-h2" id="join-the-community">Join the Community</h2>
       <p class="hv-lead"><strong>Discord:</strong> Chat with other students, ask questions, share resources · <strong>GitHub Issues:</strong> Report typos, request features, discuss content</p>
     </header>

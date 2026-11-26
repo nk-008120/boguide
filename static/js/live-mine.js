@@ -33,7 +33,7 @@
               d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' })) + '</time>' +
               '<a href="/live/">' + esc(r.live_sessions.topic) + '</a>' + out + '</li>';
           }).join('');
-          box.innerHTML = '<p class="live-mine-label">BiOLive / ' + (rows ? 'Your next live sessions' : 'Weekend paper solving') + '</p>' +
+          box.innerHTML = '<p class="live-mine-label">' + (rows ? 'Your next live sessions' : 'Weekend paper solving') + '</p>' +
             (rows ? '<ul class="live-mine-list">' + rows + '</ul>' : '') +
             '<a class="live-mine-more" href="/live/">' + (rows ? 'Open the calendar' : 'Join a live session this weekend') + ' &rarr;</a>';
         });

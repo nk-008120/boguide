@@ -60,6 +60,8 @@
 
 {{- if $rows }}
 <p class="papers-summary">{{ len $rows }} question{{ if ne (len $rows) 1 }}s{{ end }} across the archive, searchable and filterable by olympiad, year, and topic{{ if $hasDifficulty }}, and difficulty{{ end }}.</p>
+
+{{ partial "custom/theory-guide-feature.html" (dict "variant" "compact" "label" "Theory exam strategy" "context" "Drilling hard questions? Read how an IBO gold medallist reads a problem for its mechanism before touching the statements.") }}
 <div class="papers-search">
   <input type="text" id="qb-filter" class="papers-search-input" placeholder="Search questions…" autocomplete="off">
   {{- if gt (len $olympiadOptions) 1 }}

@@ -15,10 +15,11 @@ body.fx #content > h1::before {
   top: 0;
   left: 0;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
   font-weight: 400;
   line-height: 1;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   white-space: nowrap;
   color: var(--fx-accent);
@@ -104,9 +105,10 @@ html.dark body.fx .account-tabs {
 body.fx .account-tab {
   padding: 0.6rem 0;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.76rem;
   font-weight: 500;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   transition: opacity 0.3s ease, color 0.3s ease, border-color 0.3s ease;
 }
@@ -151,15 +153,17 @@ html.dark body.fx .account-form textarea:focus {
 }
 body.fx .account-form input.account-otp-code {
   font-family: var(--fx-mono);
-  letter-spacing: 0.4em;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
 }
 body.fx .account-form button[type="submit"] {
   align-self: flex-start;
 }
 body.fx .account-link-btn {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   text-decoration: none;
   color: var(--fx-accent);

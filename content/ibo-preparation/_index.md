@@ -61,6 +61,8 @@ Our cross-year analysis shows that the correlation between theory score and fina
 
 This doesn't mean practicals don't matter -- they absolutely do, especially at the medal boundaries. But it does mean that theory preparation should take priority in your study plan.
 
+{{< theory-guide id="ibo" label="Theory exam strategy" text="Written by an IBO 2026 gold medallist for IBO theory papers: how to read a problem before its statements, pace 50 problems in 3 hours, and turn every mock exam into points." >}}
+
 ## What actually gets tested
 
 IBO expects genuine breadth across the whole syllabus. The [15-section learning path](/resources/#browse-all-subjects) reflects the topics you should be comfortable with. But not all topics carry equal weight.
@@ -176,7 +178,7 @@ If your school has a lab, ask your biology teacher for access. If it doesn't, se
 
 **Memorizing without understanding mechanisms.** At IBO level, questions are designed to test whether you understand *why* something happens, not just *what* happens. If you can't explain the mechanism, you don't know it well enough.
 
-**Neglecting time management.** Each theory paper demands roughly 200 true/false evaluations in 150 minutes. That's about 45 seconds per statement. If you haven't practiced under time pressure, your accuracy will drop sharply under exam conditions.
+**Neglecting time management.** Each theory paper demands roughly 200 true/false evaluations in 150 minutes. That's about 45 seconds per statement. If you haven't practiced under time pressure, your accuracy will drop sharply under exam conditions. For a full pacing strategy, see [How to Get Better at Theory Exams](/biobytes/articles/theory-exams/#the-multi-pass-approach).
 
 ## What sets gold medalists apart
 

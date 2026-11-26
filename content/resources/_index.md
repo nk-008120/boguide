@@ -144,6 +144,8 @@ Looking for a structured plan rather than individual topics? See our exam-specif
   {{< card link="/plans/" title="Study Plans" subtitle="Time-based study plans from a full two-year runway down to a 7-day sprint." >}}
 {{< /cards >}}
 
+{{< theory-guide variant="compact" label="Theory exam strategy" text="Knowing the notes is half of it. An IBO gold medallist on turning that knowledge into points on the theory papers." >}}
+
 ## Browse All Subjects
 
 Sections marked **✅ Verified** have gone through our full review workflow (see [About](../about/)) and are considered complete; the rest are still in progress.

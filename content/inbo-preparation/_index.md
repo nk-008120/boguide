@@ -236,6 +236,8 @@ OCSC is the stage where practical skills matter most. If you've been studying th
 
 For current OCSC dates, format, and logistics, always refer to the [HBCSE Biology Olympiad site](https://olympiads.hbcse.tifr.res.in/subjects/biology/).
 
+{{< theory-guide id="inbo" label="Exam strategy" text="Written for IBO-style papers, and directly useful for OCSC and the IBO itself: reading for the mechanism, pacing a full paper, learning from mock exams, and the maths behind data questions." >}}
+
 ## Common mistakes
 
 **Treating NCERT as sufficient.** NCERT is the foundation, but it's not the ceiling. Students who study only NCERT will likely qualify for NSEB but will find INBO significantly harder. Start the bridge to Campbell early.

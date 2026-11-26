@@ -16,10 +16,11 @@ body.fx-s #content > h1::before {
   top: 0;
   left: 0;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
   font-weight: 400;
   line-height: 1;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   white-space: nowrap;
   color: var(--fx-accent);
@@ -57,6 +58,7 @@ body.fx-s .papers-leaderboard-root::after {
 body.fx-s .papers-leaderboard-root > p {
   margin: 0.5rem 0;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.82rem;
   letter-spacing: 0.04em;
   color: var(--fx-muted);
@@ -76,9 +78,10 @@ html.dark body.fx-s .papers-leaderboard-table th {
   border: 0;
   background: transparent;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.68rem;
   font-weight: 400;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   text-align: left;
   color: var(--fx-muted);
@@ -97,6 +100,7 @@ body.fx-s .papers-leaderboard-table td:first-child {
   border-left: 1px solid var(--fx-line);
   border-radius: 14px 0 0 14px;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.85rem;
   color: var(--fx-accent);
 }

@@ -20,10 +20,11 @@ body.fx #content > h1::before {
   top: 0;
   left: 0;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
   font-weight: 400;
   line-height: 1;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   white-space: nowrap;
   color: var(--fx-accent);
@@ -108,10 +109,11 @@ body.fx #dashboard-content > h2::before {
   top: 0;
   left: 0;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
   font-weight: 400;
   line-height: 1;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--fx-accent);
 }
@@ -147,7 +149,8 @@ body.fx .dashboard-stat-label,
 body.fx .dashboard-next-header,
 body.fx .dashboard-readiness-detail {
   font-family: var(--fx-mono);
-  letter-spacing: 0.1em;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
   color: var(--fx-muted);
 }
 
@@ -198,7 +201,8 @@ body.fx .dashboard-topic-item:hover {
 body.fx .dashboard-mastery-badge {
   border-radius: var(--fx-pill);
   font-family: var(--fx-mono);
-  letter-spacing: 0.08em;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
 }
 body.fx .dashboard-recent-item {
   transition: border-color 0.45s var(--fx-ease);
@@ -209,6 +213,7 @@ body.fx .dashboard-recent-item:hover {
 }
 body.fx .dashboard-recent-score {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
 }
 body.fx .dashboard-streak-dot {
   border-radius: 5px;

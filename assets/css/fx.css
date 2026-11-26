@@ -222,8 +222,9 @@ body.fx .biolab-hub-header,
 body.fx .fr-kicker,
 body.fx .fp-kicker {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-weight: 400;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.06em;
   color: var(--fx-accent);
 }
 body.fx .biolab-hub-status {

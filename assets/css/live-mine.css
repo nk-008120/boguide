@@ -13,8 +13,9 @@ body.fx .live-mine {
 body.fx .live-mine-label {
   margin: 0 0 0.6rem;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.7rem;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--fx-accent);
 }
@@ -35,6 +36,7 @@ body.fx .live-mine-list li {
 }
 body.fx .live-mine-list time {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
   letter-spacing: 0.06em;
   color: var(--fx-muted);
@@ -63,8 +65,9 @@ body.fx .live-mine-out {
   border-radius: var(--fx-pill);
   background: transparent;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.66rem;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--fx-muted);
   cursor: pointer;
@@ -77,8 +80,9 @@ body.fx .live-mine-more {
   display: inline-block;
   margin-top: 0.7rem;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.72rem;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   text-decoration: none;
   color: var(--fx-accent);

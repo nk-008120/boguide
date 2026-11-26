@@ -245,9 +245,10 @@ html.hv-js .home-v2 [data-reveal] {
   gap: 0.3rem 0.5rem;
   margin: 0.2rem 0 0;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.66rem;
   line-height: 1.4;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--fx-muted);
 }
@@ -314,8 +315,9 @@ html.hv-js .home-v2 [data-reveal] {
 .home-v2 .hv-globe-tip-status {
   margin-top: 0.25rem;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.64rem;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--fx-muted);
 }
@@ -625,8 +627,9 @@ html.hv-js .home-v2 [data-reveal] {
   display: flex;
   justify-content: space-between;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.68rem;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--fx-muted);
   pointer-events: none;
@@ -639,9 +642,10 @@ html.hv-js .home-v2 [data-reveal] {
   gap: 0.6rem;
   margin: 0 0 1.25rem;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.74rem;
   line-height: 1.4;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--fx-accent);
 }
@@ -884,9 +888,10 @@ html.hv-js .home-v2 [data-reveal] {
 .home-v2 .hv-stats dt {
   margin: 0;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.68rem;
   font-weight: 400;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--fx-muted);
 }
@@ -1200,8 +1205,9 @@ html.hv-js .home-v2 [data-reveal] {
 }
 .home-v2 .hv-tile-n {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.78rem;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.06em;
   color: var(--fx-accent);
   padding-top: 0.2rem;
 }
@@ -1264,8 +1270,9 @@ html.hv-js .home-v2 [data-reveal] {
 }
 .home-v2 .hv .hv-folder-count {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.66rem;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--fx-accent);
 }
@@ -1314,8 +1321,9 @@ html.hv-js .home-v2 [data-reveal] {
   flex: none;
   padding-top: 0.12rem;
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.7rem;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.06em;
   color: var(--fx-accent);
 }
 .home-v2 .hv .hv-file-title {
@@ -1494,6 +1502,7 @@ html.hv-js .home-v2 [data-reveal] {
 }
 .home-v2 .hv .hv-list code {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.85em;
   padding: 0.1em 0.4em;
   border: 1px solid var(--fx-line);
@@ -1524,8 +1533,9 @@ html.hv-js .home-v2 [data-reveal] {
 .home-v2 .hv-log-date,
 .home-v2 .hv-log-by {
   font-family: var(--fx-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.74rem;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--fx-accent);
 }

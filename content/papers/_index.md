@@ -22,6 +22,8 @@ Past Papers holds real questions from past Biology Olympiads, with answers, brow
   {{< card link="question-bank/" title="Question Bank" icon="search" subtitle="Every question across the whole archive, in one searchable table. Filter by olympiad, year, topic, and difficulty to find practice on exactly what you need." >}}
 {{< /cards >}}
 
+{{< theory-guide id="papers" label="Before you practise" text="Past papers are worth most when you know what to do with them. An IBO 2026 gold medallist on pacing a paper, chasing 4/4s and learning from every mistake afterwards." >}}
+
 {{< cards cols="2" >}}
   {{< card link="inbo/" title="Indian National Biology Olympiad" subtitle="INBO theory papers with interactive quizzes. MCQ, true/false, numeric, and matching questions. 2026." tag="New" tagColor="green" >}}
 {{< /cards >}}

@@ -68,6 +68,8 @@ The IBO has two kinds of exam, and they count equally towards your final score.
 
 Questions are often at first-year university level or above, which is why preparation usually starts a year or two ahead.
 
+{{< theory-guide variant="compact" label="Sitting the theory papers" text="How an IBO gold medallist approaches the 4-statement problems, the scoring and the clock." >}}
+
 ## How medals are awarded
 
 Results are individual, not by country. Each competitor's theory and practical scores are standardised, weighted equally and combined into a final score. Medals then follow a fixed mathematical procedure, without discussion by the jury:

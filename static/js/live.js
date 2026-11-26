@@ -175,7 +175,7 @@
     var end = new Date(s.start.getTime() + s.duration_min * 60000);
     var count = state.counts[s.id] || 0;
     return '<article class="live-card">' +
-      '<p class="live-card-label">' + esc(fmtDate(s.start, true)) + ' / ' + s.duration_min + ' min' +
+      '<p class="live-card-label">' + esc(fmtDate(s.start, true)) + ', ' + s.duration_min + ' min' +
       (s.status === 'cancelled' ? ' / Cancelled' : '') + '</p>' +
       '<p class="live-card-title">' + esc(s.topic) + '</p>' +
       '<dl class="live-meta">' +

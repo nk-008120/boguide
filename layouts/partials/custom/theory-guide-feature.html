@@ -1,0 +1,29 @@
+{{- $variant := .variant | default "full" -}}
+{{- $url := "/biobytes/articles/theory-exams/" -}}
+{{- $context := .context | default "" -}}
+{{- if eq $variant "compact" -}}
+<a class="tgf tgf--compact" href="{{ $url }}">
+  <span class="tgf-label"><i class="tgf-dot" aria-hidden="true"></i>{{ with .label }}{{ . }}{{ else }}Featured guide{{ end }}</span>
+  <span class="tgf-compact-body">
+    <span class="tgf-title">How to Get Better at Theory Exams</span>
+    <span class="tgf-text">{{ with $context }}{{ . }}{{ else }}An IBO gold medallist on chasing 4/4s, pacing a paper and learning from every mock exam.{{ end }}</span>
+  </span>
+  <span class="tgf-go">Read the guide <span aria-hidden="true">&rarr;</span></span>
+</a>
+{{- else -}}
+<section class="tgf tgf--full" aria-labelledby="tgf-title-{{ .id | default "main" }}">
+  <div class="tgf-main">
+    <p class="tgf-label"><i class="tgf-dot" aria-hidden="true"></i>{{ with .label }}{{ . }}{{ else }}Featured guide{{ end }}</p>
+    <h2 class="tgf-title" id="tgf-title-{{ .id | default "main" }}"><a href="{{ $url }}">How to Get Better at Theory Exams</a></h2>
+    <p class="tgf-by">By Yehuda Lester, IBO 2026 Gold Medallist, Israel</p>
+    <p class="tgf-text">{{ with $context }}{{ . }}{{ else }}One of the most complete theory exam guides on BiOGuide. How a gold medallist reads a problem, paces a 50-problem paper, and turns every mock exam into points.{{ end }}</p>
+    <a class="tgf-btn" href="{{ $url }}">Read the guide <span aria-hidden="true">&rarr;</span></a>
+  </div>
+  <ol class="tgf-points">
+    <li><a href="{{ $url }}#getting-44s"><b>Chase 4/4s</b><span>Why one full problem beats two 3/4s.</span></a></li>
+    <li><a href="{{ $url }}#the-multi-pass-approach"><b>The multi-pass approach</b><span>Easy problems first, then sweep the rest.</span></a></li>
+    <li><a href="{{ $url }}#reflections"><b>Learn from mistakes</b><span>What to do in the hours after a mock exam.</span></a></li>
+    <li><a href="{{ $url }}#bayes-theorem"><b>Think in probabilities</b><span>Units, comparisons and Bayes for T/F statements.</span></a></li>
+  </ol>
+</section>
+{{- end -}}
