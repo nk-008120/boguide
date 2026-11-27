@@ -16,21 +16,18 @@ aliases:
 <div class="testimonial-article">
 
 <div class="testimonial-author">
-  <img src="/avatars/avatar-01.svg" alt="Yehuda Lester" class="testimonial-author-photo">
+  <img src="/ylavat.png" alt="Yehuda Lester" class="testimonial-author-photo">
   <div class="testimonial-author-info">
     <h3>Yehuda Lester</h3>
     <div class="testimonial-author-tagline">🥇 IBO 2026 Gold Medallist &middot; Israel 🇮🇱</div>
-    <p class="testimonial-author-bio">Yehuda Lester wrote this guide for friends preparing for the IBO and shared it with BiOGuide. It is published here in Yehuda's own words, lightly edited, with a few notes from BiOGuide marked as such.</p>
+    <p class="testimonial-author-bio">Hi! My name is Yehuda. I'm an IBO gold medallist, and these are some general tips that helped me get better at the art of filling in the little T/F bubbles on theory exams so that, when my answer sheet goes through the scanner, it outputs a number closer to 50 than 0. It is an art that not only gave me a piece of metal with a hole in the middle, but also changed how I think about and see the world. I hope these tips not only help you fill bubbles a little better, but also, even if only a little, make you think about and see our beautiful world.<br><br>
+    Yehuda Lester wrote this guide for friends preparing for the IBO and shared it with BiOGuide. It is published here in Yehuda's own words, lightly edited, with a few notes from BiOGuide marked as such.</p>
   </div>
 </div>
 
 <div class="testimonial-quote-block">
 <p>I hope these tips not only help you fill bubbles a little better, but also, even if only a little, make you think about and see our beautiful world.</p>
 </div>
-
-## Introduction
-
-Hi! My name is Yehuda. I'm an IBO gold medallist, and these are some general tips that helped me get better at the art of filling in the little T/F bubbles on theory exams so that, when my answer sheet goes through the scanner, it outputs a number closer to 50 than 0. It is an art that not only gave me a piece of metal with a hole in the middle, but also changed how I think about and see the world. I hope these tips not only help you fill bubbles a little better, but also, even if only a little, make you think about and see our beautiful world.
 
 ### What this guide is
 

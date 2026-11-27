@@ -4961,11 +4961,13 @@ html.dark .bio-consent-btn-primary { background: #8965c4; color: #ffffff; border
 @media print { .bio-consent { display: none; } }
 
 .tgf {
-  --tgf-ink: #1a1a2e;
-  --tgf-muted: #55607a;
-  --tgf-line: rgba(26, 26, 46, 0.12);
-  --tgf-surface: #ffffff;
-  --tgf-tint: rgba(137, 101, 196, 0.08);
+  --tgf-ink: #2a2418;
+  --tgf-muted: #5c5038;
+  --tgf-line: rgba(120, 86, 38, 0.24);
+  --tgf-surface: #f9f0d6;
+  --tgf-mottle: rgba(190, 150, 80, 0.22);
+  --tgf-edge: rgba(150, 104, 40, 0.24);
+  --tgf-tint: rgba(255, 251, 238, 0.5);
   --tgf-accent: #7450b8;
   --tgf-sage: #4f6e4b;
   --tgf-on-accent: #ffffff;
@@ -4973,18 +4975,26 @@ html.dark .bio-consent-btn-primary { background: #8965c4; color: #ffffff; border
   color: var(--tgf-ink);
   border: 1px solid var(--tgf-line);
   border-radius: 16px;
-  background: var(--tgf-surface);
+  background-color: var(--tgf-surface);
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .32 0 0 0 0 .14 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E"),
+    radial-gradient(circle at 18% 28%, var(--tgf-mottle), transparent 38%),
+    radial-gradient(circle at 78% 70%, var(--tgf-mottle), transparent 42%),
+    radial-gradient(circle at 55% 8%, var(--tgf-mottle), transparent 30%);
+  box-shadow: inset 0 0 48px var(--tgf-edge);
   font-family: 'Montserrat', system-ui, sans-serif;
 }
 html.dark .tgf {
-  --tgf-ink: #ecebf3;
-  --tgf-muted: #a9adc2;
-  --tgf-line: rgba(236, 235, 243, 0.14);
-  --tgf-surface: #17171f;
-  --tgf-tint: rgba(167, 139, 250, 0.1);
-  --tgf-accent: #b9a2ef;
-  --tgf-sage: #93b58e;
-  --tgf-on-accent: #17171f;
+  --tgf-ink: #f1e8d3;
+  --tgf-muted: #bcae92;
+  --tgf-line: rgba(241, 232, 211, 0.16);
+  --tgf-surface: #2b241a;
+  --tgf-mottle: rgba(120, 90, 45, 0.22);
+  --tgf-edge: rgba(0, 0, 0, 0.45);
+  --tgf-tint: rgba(255, 240, 210, 0.05);
+  --tgf-accent: #c9b3f2;
+  --tgf-sage: #a3c09d;
+  --tgf-on-accent: #1d1810;
 }
 .tgf a {
   color: inherit;
