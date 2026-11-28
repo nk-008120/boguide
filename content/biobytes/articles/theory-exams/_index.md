@@ -20,7 +20,7 @@ aliases:
   <div class="testimonial-author-info">
     <h3>Yehuda Lester</h3>
     <div class="testimonial-author-tagline">🥇 IBO 2026 Gold Medallist &middot; Israel 🇮🇱</div>
-    <p class="testimonial-author-bio">Hi! My name is Yehuda. I'm an IBO gold medallist, and these are some general tips that helped me get better at the art of filling in the little T/F bubbles on theory exams so that, when my answer sheet goes through the scanner, it outputs a number closer to 50 than 0. It is an art that not only gave me a piece of metal with a hole in the middle, but also changed how I think about and see the world. I hope these tips not only help you fill bubbles a little better, but also, even if only a little, make you think about and see our beautiful world.<br><br>
+    <p class="testimonial-author-bio">Hi! I'm Yehuda. I'm an Israeli high school student, a math nerd by heart, and a retired Origami folder. My favorite lab topic is camp dinner - arthropod morphology combined with gut physiology. I started my olympiad journey on the math and CS teams, and started doing biology as a side hustle. After a year in which I read 1.5 Campbell chapters, I discovered I might be good at biology, so I read Campbell back-to-back, which was the best decision I ever made. My heart still belongs to math, which is why I solve biology olympiads with 10% Campbell knowledge, 0% advanced knowledge, and 90% math vibes :) Studying biology truly changed how I view the world and what I want to do with my life (2023 Yehuda could never believe 2026 Yehuda wants to be a biologist), and I hope that it will have good effects on you as well :) Feel free to contact me at yehudalester1234@gmail.com for questions, cool ideas, or gossip :)<br><br>
     Yehuda Lester wrote this guide for friends preparing for the IBO and shared it with BiOGuide. It is published here in Yehuda's own words, lightly edited, with a few notes from BiOGuide marked as such.</p>
   </div>
 </div>
@@ -28,6 +28,9 @@ aliases:
 <div class="testimonial-quote-block">
 <p>I hope these tips not only help you fill bubbles a little better, but also, even if only a little, make you think about and see our beautiful world.</p>
 </div>
+
+### Why this guide
+Hi! My name is Yehuda. I'm an IBO gold medallist, and these are some general tips that helped me get better at the art of filling in the little T/F bubbles on theory exams so that, when my answer sheet goes through the scanner, it outputs a number closer to 50 than 0. It is an art that not only gave me a piece of metal with a hole in the middle, but also changed how I think about and see the world. I hope these tips not only help you fill bubbles a little better, but also, even if only a little, make you think about and see our beautiful world.
 
 ### What this guide is
 
