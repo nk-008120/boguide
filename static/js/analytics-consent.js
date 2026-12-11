@@ -46,6 +46,7 @@
         capture_pageview: false,
         disable_session_recording: true,
         persistence: 'localStorage',
+        advanced_disable_flags: true,
         loaded: function () {
           document.dispatchEvent(new CustomEvent('bio:posthog-ready'));
         }
