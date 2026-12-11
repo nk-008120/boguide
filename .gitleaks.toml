@@ -4,8 +4,9 @@ title = "BiOGuide secret scan"
 useDefault = true
 
 [allowlist]
-description = "Fixture staff keys that exist only inside the throwaway database built by tests/rls/biolive.test.mjs"
+description = "Fixture staff keys that exist only inside the throwaway database built by tests/rls/biolive.test.mjs, and the public Sentry DSN key that browsers send with every CSP report"
 regexes = [
   '''correct-horse-battery-staple-32ch''',
   '''a-key-that-has-been-revoked-0000''',
+  '''0db7cd23351b7a90edc2ddc96327f6de''',
 ]
